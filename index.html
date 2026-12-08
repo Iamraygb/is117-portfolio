@@ -93,10 +93,209 @@
     <!--The main element identifies the primary task of this webpage-->
     <!-- Boostraps contianer clas keept the content centered and responsive-->
      <!--py-5 adds vertical padding so the content has breathing room-->
-    <main class="container py-5">
-    <h1 class="text-primary">My Portfolio</h1>
-    <p>Testing my first Bootstrap webpage.</p>
+  
+<!-- HOMEPAGE HERO
+     This section introduces my portfolio before visitors explore specific projects.
+     Bootstrap's container, row, and column classes control the responsive layout.
+     On smaller screens, the text and image will stack vertically. -->
+
+<main>
+
+    <section class="home-hero py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <!-- The first column contains the main message.
+                     col-lg-6 gives it half the row on large screens.
+                     On phones, it takes the full available width. -->
+
+                <div class="col-12 col-lg-6">
+                    <p class="eyebrow mb-3">
+                        Interaction Design • HCI • Product Thinking
+                    </p>
+
+                    <h1 class="display-4 fw-bold">
+                        This portfolio is always in progress.
+                    </h1>
+
+                    <p class="lead mt-4">
+                        Hi, I'm Ray. My work explores how research,
+                        design, and technology can come together to
+                        create useful products and experiences.
+                    </p>
+
+                    <p>
+                        This is an evolving collection of my work,
+                        from Industrial Design to Human-Computer
+                        Interaction, research, and product development.
+                    </p>
+
+                    <!-- These buttons use Bootstrap styles and link
+                         to pages that already exist in the repository. -->
+
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a href="projects.html" class="btn btn-primary btn-lg">
+                            Explore Projects
+                        </a>
+
+                        <a href="contact.html" class="btn btn-outline-primary btn-lg">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <!-- The second column displays a temporary illustration.
+                     img-fluid prevents it from overflowing on narrow screens.
+                     The alt attribute describes the image for accessibility. -->
+
+                <div class="col-12 col-lg-6 text-center">
+                    <img
+                        src="https://placehold.co/720x520/e4ecf8/173357/png?text=Design+%2B+Research"
+                        alt="Temporary graphic representing design and research"
+                        class="img-fluid rounded-4 shadow-sm"
+                    >
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED WORK
+         Bootstrap cards are required by P4.
+         row-cols-1 displays one card per row on phones, while
+         row-cols-md-3 displays three columns on larger screens. -->
+
+    <section class="container py-5">
+        <div class="mb-4">
+            <p class="eyebrow">Selected Work</p>
+            <h2>Explore what I've been working on.</h2>
+            <p class="text-secondary">
+                Projects across digital experiences, physical products,
+                and human-centered research.
+            </p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+
+            <!-- CARD 1: HOP
+                 card h-100 keeps each card the same height.
+                 The image is temporary and can be replaced with
+                 an actual project screenshot later. -->
+
+            <div class="col">
+                <article class="card portfolio-card h-100">
+                    <img
+                        src="https://placehold.co/800x500/dce9f9/173357/png?text=HOP+Campus+Navigation"
+                        class="card-img-top"
+                        alt="Temporary graphic for the HOP campus navigation project"
+                    >
+
+                    <div class="card-body d-flex flex-column">
+                        <span class="project-type">HCI / Wayfinding</span>
+
+                        <h3 class="h5 card-title mt-2">HOP</h3>
+
+                        <p class="card-text">
+                            Exploring more accessible navigation
+                            experiences across university campuses,
+                            including the transition from outdoor to
+                            indoor wayfinding.
+                        </p>
+
+                        <a href="case-studies.html"
+                           class="btn btn-outline-primary mt-auto">
+                            Explore Case Study
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- CARD 2: BROKER
+                 This project explores how students discover timely
+                 opportunities, food, and events around campus. -->
+
+            <div class="col">
+                <article class="card portfolio-card h-100">
+                    <img
+                        src="https://placehold.co/800x500/e8f4df/173357/png?text=broker."
+                        class="card-img-top"
+                        alt="Temporary graphic for the broker campus discovery project"
+                    >
+
+                    <div class="card-body d-flex flex-column">
+                        <span class="project-type">UX / Product Design</span>
+
+                        <h3 class="h5 card-title mt-2">broker.</h3>
+
+                        <p class="card-text">
+                            A campus-focused concept for helping students
+                            discover nearby food, events, deals, and
+                            opportunities shared by organizers.
+                        </p>
+
+                        <a href="projects.html"
+                           class="btn btn-outline-primary mt-auto">
+                            View Project
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- CARD 3: INDUSTRIAL DESIGN
+                 This category represents the physical-product side
+                 of my design background. -->
+
+            <div class="col">
+                <article class="card portfolio-card h-100">
+                    <img
+                        src="https://placehold.co/800x500/f3ebe2/173357/png?text=Industrial+Design"
+                        class="card-img-top"
+                        alt="Temporary graphic representing industrial design work"
+                    >
+
+                    <div class="card-body d-flex flex-column">
+                        <span class="project-type">Physical Product Design</span>
+
+                        <h3 class="h5 card-title mt-2">Industrial Design</h3>
+
+                        <p class="card-text">
+                            Exploring form, ergonomics, modeling,
+                            prototyping, and the relationship
+                            between physical objects and their users.
+                        </p>
+
+                        <a href="projects.html"
+                           class="btn btn-outline-primary mt-auto">
+                            See Design Work
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FINAL CALL TO ACTION
+         This reinforces the purpose established in Project Part 1:
+         encouraging visitors to make contact after reviewing my work. -->
+
+    <section class="container pb-5">
+        <div class="contact-banner text-center p-5">
+            <h2>See something interesting?</h2>
+
+            <p class="mx-auto">
+                I'm interested in conversations about design,
+                research, product development, and collaboration.
+            </p>
+
+            <a href="contact.html" class="btn btn-primary mt-2">
+                Let's Connect
+            </a>
+        </div>
+    </section>
+
 </main>
+
 
 
 <!-- The footer appears across all portfolio pages.

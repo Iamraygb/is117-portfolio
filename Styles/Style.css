@@ -1,1 +1,191 @@
-/* Developer: ChatGPT and Ray Sama Bisong, IS117-003, Fall 2026 */
+
+/* DEVELOPER: Ray Sama Bisong, IS117-003, Fall 2026 */
+
+/* GLOBAL STYLING
+   These variables store reusable colors.
+   Changing a variable updates every rule that uses it,
+   helping the website maintain visual consistency. */
+
+:root {
+    --primary-color: #315dc7;
+    --dark-color: #17263e;
+    --muted-color: #596a7c;
+    --light-color: #f2f5fa;
+}
+
+/* These rules establish the default typography and colors.
+   Bootstrap remains responsible for the responsive grid,
+   while my custom stylesheet controls the portfolio identity. */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: white;
+    color: var(--dark-color);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    letter-spacing: -0.03em;
+}
+
+h2 {
+    font-weight: 700;
+}
+
+/* NAVIGATION
+   These rules personalize the appearance of the navbar
+   without replacing Bootstrap's built-in responsive behavior. */
+
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: -0.05em;
+    color: var(--dark-color);
+}
+
+.nav-link {
+    font-weight: 500;
+}
+
+/* HOMEPAGE HERO
+   The gradient makes the homepage visually different
+   from the simpler interior pages, as required by P4. */
+
+.home-hero {
+    background: linear-gradient(
+        120deg,
+        #edf2fc,
+        #f8fafc,
+        #eaf6f0
+    );
+}
+
+.home-hero h1 {
+    color: var(--dark-color);
+}
+
+.home-hero .lead {
+    color: var(--muted-color);
+}
+
+/* The eyebrow is a small category label used above headings.
+   Uppercase letters and spacing separate it from body text. */
+
+.eyebrow {
+    color: var(--primary-color);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+}
+
+/* BUTTONS
+   These rules create consistent button colors while retaining
+   Bootstrap's button sizing, borders, and interaction states. */
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #21469c;
+    border-color: #21469c;
+}
+
+.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* PROJECT CARDS
+   The border and rounded corners give each project a clear
+   boundary. The images use object-fit so they remain consistent. */
+
+.portfolio-card {
+    border: 1px solid #dce4ed;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-4px);
+}
+
+.portfolio-card .card-img-top {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.portfolio-card .card-body {
+    padding: 1.5rem;
+}
+
+.portfolio-card .card-text {
+    color: var(--muted-color);
+}
+
+.project-type {
+    color: var(--primary-color);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+/* CALL TO ACTION
+   This banner visually separates the final invitation to
+   contact me from the featured-project cards above it. */
+
+.contact-banner {
+    background-color: var(--light-color);
+    border-radius: 18px;
+}
+
+/* INTERIOR PAGES
+   These shared rules will also be used on the About,
+   Projects, Case Studies, Resume, and Contact pages. */
+
+.page-header {
+    background-color: var(--light-color);
+    padding: 3rem 0;
+}
+
+.page-content {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+/* MOBILE RESPONSIVENESS
+   This media query makes additional adjustments below 768px.
+   Bootstrap already stacks the grid columns at smaller widths. */
+
+@media (max-width: 767.98px) {
+    .home-hero {
+        text-align: center;
+    }
+
+    .home-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .home-hero .d-flex {
+        justify-content: center;
+    }
+
+    .contact-banner {
+        padding: 2rem !important;
+    }
+}
+
+/* Accessibility: users who prefer less motion should not
+   experience the hover movement on project cards. */
+
+@media (prefers-reduced-motion: reduce) {
+    .portfolio-card {
+        transition: none;
+    }
+
+    .portfolio-card:hover {
+        transform: none;
+    }
+}
