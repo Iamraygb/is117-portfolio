@@ -93,10 +93,117 @@
     <!--The main element identifies the primary task of this webpage-->
     <!-- Boostraps contianer clas keept the content centered and responsive-->
      <!--py-5 adds vertical padding so the content has breathing room-->
-    <main class="container py-5">
-    <h1 class="text-primary">My Projects</h1>
-    <p>Testing my first Bootstrap webpage.</p>
+    
+<!-- PROJECTS PAGE
+     This page organizes my work into design categories.
+     Bootstrap's responsive grid displays cards side by side
+     on wider screens and stacks them on phones. -->
+
+<main class="flex-grow-1">
+
+    <section class="page-header">
+        <div class="container">
+            <p class="eyebrow">Selected Work</p>
+            <h1>My Projects</h1>
+            <p>
+                A collection of projects exploring physical products,
+                interactive systems, and human-centered research.
+            </p>
+        </div>
+    </section>
+
+    <section class="container page-content">
+
+        <h2>Human-Computer Interaction</h2>
+
+        <p>
+            My HCI projects explore how people interact with digital
+            systems and how research can guide the development of
+            useful experiences. These projects include campus
+            navigation, opportunity discovery, and interactive learning.
+        </p>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4 mt-3">
+
+            <!-- The col class creates a responsive grid item.
+                 The h-100 class makes cards in the same row
+                 stretch to a consistent height. -->
+
+            <div class="col">
+                <article class="card portfolio-card h-100">
+                    <img
+                        src="https://placehold.co/800x500/dce9f9/173357/png?text=HOP"
+                        class="card-img-top"
+                        alt="Temporary image for the HOP campus navigation project"
+                    >
+
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="h5">HOP — Campus Navigation</h3>
+
+                        <p class="card-text">
+                            A campus wayfinding concept that explores
+                            how visitors can move more confidently
+                            between outdoor routes and indoor spaces.
+                        </p>
+
+                        <a href="case-studies.html#hop"
+                           class="btn btn-outline-primary mt-auto">
+                            View Case Study
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col">
+                <article class="card portfolio-card h-100">
+                    <img
+                        src="https://placehold.co/800x500/e8f4df/173357/png?text=broker."
+                        class="card-img-top"
+                        alt="Temporary image for the broker campus discovery concept"
+                    >
+
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="h5">broker. — Campus Discovery</h3>
+
+                        <p class="card-text">
+                            A product concept focused on helping
+                            students discover nearby food, events,
+                            deals, and opportunities shared by
+                            campus organizers.
+                        </p>
+
+                        <a href="case-studies.html#broker"
+                           class="btn btn-outline-primary mt-auto">
+                            View Case Study
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+
+        <!-- Industrial Design remains a category on this page,
+             rather than an additional HTML page.
+             This preserves the six-page structure from P2. -->
+
+        <h2 class="mt-5">Industrial Design</h2>
+
+        <p>
+            My Industrial Design experience includes exploring
+            physical products through research, sketching,
+            ergonomics, modeling, and prototype development.
+            These skills remain part of how I approach digital
+            design problems today.
+        </p>
+
+        <a href="contact.html" class="btn btn-primary mt-3">
+            Discuss My Work
+        </a>
+
+    </section>
+
 </main>
+
 
 
 <!-- The footer appears across all portfolio pages.

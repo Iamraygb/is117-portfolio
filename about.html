@@ -93,10 +93,73 @@
     <!--The main element identifies the primary task of this webpage-->
     <!-- Boostraps contianer clas keept the content centered and responsive-->
      <!--py-5 adds vertical padding so the content has breathing room-->
-    <main class="container py-5">
-    <h1 class="text-primary">About Me</h1>
-    <p>Testing my first Bootstrap webpage.</p>
+   
+<!-- ABOUT PAGE
+     This page introduces my background and explains how my
+     interests developed from Industrial Design into HCI. -->
+
+<main class="flex-grow-1">
+
+    <section class="page-header">
+        <div class="container">
+            <p class="eyebrow">My Journey</p>
+            <h1>About Me</h1>
+            <p>Exploring the connections between people, products, and technology.</p>
+        </div>
+    </section>
+
+    <!-- Bootstrap's float-md-end positions the image beside the text
+         on medium and larger screens. On smaller screens it returns
+         to the normal document flow. -->
+
+    <section class="container page-content">
+        <img
+            src="https://placehold.co/420x300/e4ecf8/173357/png?text=Design+Journey"
+            class="img-fluid rounded-4 float-md-end ms-md-4 mb-3"
+            alt="Temporary illustration representing my journey through design"
+            width="420"
+            height="300"
+        >
+
+        <h2>From Physical Products to Digital Experiences</h2>
+
+        <p>
+            My background began in Industrial Design, where I learned
+            about form, ergonomics, modeling, and prototyping. These
+            experiences encouraged me to think about how people interact
+            with the products and environments around them.
+        </p>
+
+        <p>
+            My growing interest in Human-Computer Interaction has
+            expanded that thinking into digital interfaces, user
+            research, and technology-enabled experiences. I am
+            interested in understanding problems before designing
+            solutions, and in exploring how design decisions affect
+            people's experiences.
+        </p>
+
+        <!-- Clearing the float prevents the following section from
+             accidentally wrapping around the image above. -->
+
+        <div class="clearfix"></div>
+
+        <h2 class="mt-5">What Guides My Work</h2>
+
+        <ul>
+            <li>Understanding people's needs through research.</li>
+            <li>Exploring ideas through sketches and prototypes.</li>
+            <li>Collaborating with multidisciplinary teams.</li>
+            <li>Testing and improving designs through feedback.</li>
+        </ul>
+
+        <a href="projects.html" class="btn btn-primary mt-3">
+            Explore My Projects
+        </a>
+    </section>
+
 </main>
+
 
 
 <!-- The footer appears across all portfolio pages.

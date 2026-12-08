@@ -93,10 +93,122 @@
     <!--The main element identifies the primary task of this webpage-->
     <!-- Boostraps contianer clas keept the content centered and responsive-->
      <!--py-5 adds vertical padding so the content has breathing room-->
-    <main class="container py-5">
-    <h1 class="text-primary">Case Studies</h1>
-    <p>Testing my first Bootstrap webpage.</p>
+  
+<!-- CASE STUDIES PAGE
+     The id attributes allow links from projects.html
+     to take visitors directly to a particular case study.
+     For example, case-studies.html#hop opens the HOP section. -->
+
+<main class="flex-grow-1">
+
+    <section class="page-header">
+        <div class="container">
+            <p class="eyebrow">Design Process</p>
+            <h1>Case Studies</h1>
+            <p>
+                Understanding the problems, research,
+                and design decisions behind selected projects.
+            </p>
+        </div>
+    </section>
+
+    <section class="container page-content">
+
+        <p>
+            I use case studies to document the process behind
+            my design work. Rather than focusing only on the
+            finished product, I want visitors to understand
+            the original problem, the research conducted,
+            the ideas explored, and lessons learned.
+        </p>
+
+        <!-- FIRST CASE STUDY
+             Bootstrap spacing classes separate each stage
+             without requiring custom CSS for every paragraph. -->
+
+        <article id="hop" class="mb-5 pt-3">
+            <p class="eyebrow">HCI / Wayfinding</p>
+            <h2>HOP — Campus Navigation</h2>
+
+            <h3 class="h5 mt-4">The Problem</h3>
+            <p>
+                Navigating unfamiliar university buildings
+                can be difficult, particularly when visitors
+                need to locate specific entrances, floors,
+                and rooms under time constraints.
+            </p>
+
+            <h3 class="h5 mt-4">Research</h3>
+            <p>
+                Our team explored the experiences of campus
+                visitors and staff to understand where
+                navigation breaks down and what information
+                people need along the way.
+            </p>
+
+            <h3 class="h5 mt-4">Design Approach</h3>
+            <p>
+                HOP investigates the combination of outdoor
+                navigation and step-by-step indoor guidance.
+                The concept considers accessibility,
+                building entrances, and transitions
+                between floors and corridors.
+            </p>
+
+            <h3 class="h5 mt-4">Reflection</h3>
+            <p>
+                This project helped me understand the value
+                of involving stakeholders early and considering
+                the complete user journey rather than
+                designing isolated interface screens.
+            </p>
+        </article>
+
+        <hr>
+
+        <!-- SECOND CASE STUDY
+             This case study is presented as an ongoing
+             design concept rather than a finished product. -->
+
+        <article id="broker" class="my-5 pt-3">
+            <p class="eyebrow">UX / Product Design</p>
+            <h2>broker. — Campus Discovery</h2>
+
+            <h3 class="h5 mt-4">The Problem</h3>
+            <p>
+                Campus opportunities are often shared across
+                disconnected channels such as group chats,
+                social media, email, and word of mouth.
+                Students may miss information or arrive
+                after an opportunity is no longer available.
+            </p>
+
+            <h3 class="h5 mt-4">Design Approach</h3>
+            <p>
+                broker. explores a shared discovery experience
+                that connects students with nearby offers,
+                leftover food, events, and other opportunities.
+                The concept considers the needs of both
+                students and the people sharing information.
+            </p>
+
+            <h3 class="h5 mt-4">Reflection</h3>
+            <p>
+                Working on this concept has encouraged me
+                to think about how information changes over
+                time and how an interface can communicate
+                availability, location, and relevance.
+            </p>
+        </article>
+
+        <a href="projects.html" class="btn btn-outline-primary">
+            Back to Projects
+        </a>
+
+    </section>
+
 </main>
+
 
 
 <!-- The footer appears across all portfolio pages.
